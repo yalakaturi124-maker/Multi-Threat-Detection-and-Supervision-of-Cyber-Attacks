@@ -1,0 +1,40 @@
+2025-08-21 01:04:19,299 - advanced_network_collector - INFO - Found 6 network interfaces
+2025-08-21 01:04:19,300 - advanced_network_collector - INFO -   Ethernet 3: 192.168.56.1
+2025-08-21 01:04:19,300 - advanced_network_collector - INFO -   Local Area Connection* 1: 169.254.85.132
+2025-08-21 01:04:19,300 - advanced_network_collector - INFO -   Local Area Connection* 2: 169.254.209.158
+2025-08-21 01:04:19,300 - advanced_network_collector - INFO -   Wi-Fi: 10.2.23.139
+2025-08-21 01:04:19,301 - advanced_network_collector - INFO -   Bluetooth Network Connection: 169.254.215.242
+2025-08-21 01:04:19,301 - advanced_network_collector - INFO -   Loopback Pseudo-Interface 1: 127.0.0.1
+2025-08-21 01:04:19,301 - advanced_network_collector - INFO - Advanced Network Collector initialized
+2025-08-21 01:04:23,663 - advanced_ml_engine - INFO - Advanced ML Engine initialized
+2025-08-21 01:04:23,681 - advanced_ml_engine - INFO - Feature preparation completed in 0.014s
+2025-08-21 01:04:23,826 - advanced_visualization - INFO - Advanced Visualization Engine initialized
+2025-08-21 01:04:23,827 - advanced_visualization - INFO - Real-time visualization updates stopped
+2025-08-21 01:06:47,101 - advanced_network_collector - INFO - Found 6 network interfaces
+2025-08-21 01:06:47,101 - advanced_network_collector - INFO -   Ethernet 3: 192.168.56.1
+2025-08-21 01:06:47,101 - advanced_network_collector - INFO -   Local Area Connection* 1: 169.254.85.132
+2025-08-21 01:06:47,102 - advanced_network_collector - INFO -   Local Area Connection* 2: 169.254.209.158
+2025-08-21 01:06:47,102 - advanced_network_collector - INFO -   Wi-Fi: 10.2.23.139
+2025-08-21 01:06:47,102 - advanced_network_collector - INFO -   Bluetooth Network Connection: 169.254.215.242
+2025-08-21 01:06:47,102 - advanced_network_collector - INFO -   Loopback Pseudo-Interface 1: 127.0.0.1
+2025-08-21 01:06:47,102 - advanced_network_collector - INFO - Advanced Network Collector initialized
+2025-08-21 01:06:50,966 - advanced_ml_engine - INFO - Advanced ML Engine initialized
+2025-08-21 01:06:50,970 - advanced_ml_engine - INFO - Feature preparation completed in 0.003s
+2025-08-21 01:06:51,132 - advanced_visualization - INFO - Advanced Visualization Engine initialized
+2025-08-21 01:06:51,133 - advanced_visualization - INFO - Real-time visualization updates stopped
+2026-02-10 12:35:48,120 - __main__ - INFO - Found 7 network interfaces
+2026-02-10 12:35:48,121 - __main__ - INFO -   Ethernet 3: 192.168.56.1
+2026-02-10 12:35:48,121 - __main__ - INFO -   McAfee VPN: 169.254.103.36
+2026-02-10 12:35:48,122 - __main__ - INFO -   Local Area Connection* 1: 169.254.85.132
+2026-02-10 12:35:48,122 - __main__ - INFO -   Local Area Connection* 2: 169.254.209.158
+2026-02-10 12:35:48,122 - __main__ - INFO -   Wi-Fi: 10.2.2.66
+2026-02-10 12:35:48,122 - __main__ - INFO -   Bluetooth Network Connection: 169.254.215.242
+2026-02-10 12:35:48,123 - __main__ - INFO -   Loopback Pseudo-Interface 1: 127.0.0.1
+2026-02-10 12:35:48,123 - __main__ - INFO - Advanced Network Collector initialized
+2026-02-10 12:35:48,123 - __main__ - INFO - Auto-selected interface: Ethernet 3
+2026-02-10 12:35:48,124 - __main__ - INFO - Starting capture on interface: Ethernet 3
+2026-02-10 12:35:48,124 - __main__ - INFO - Capture duration: 30 seconds
+2026-02-10 12:35:48,125 - __main__ - ERROR - Error during packet capture: Sniffing and sending packets is not available at layer 2: winpcap is not installed. You may use conf.L3socket or conf.L3socket6 to access layer 3
+2026-02-10 12:35:50,129 - __main__ - INFO - Data exported to: data/network_data_20260210_123550.json
+2026-02-10 12:35:50,129 - __main__ - INFO - Stopping capture...
+2026-02-10 12:35:50,129 - __main__ - INFO - Capture stopped

@@ -1,0 +1,237 @@
+# Advanced Cybersecurity Detection System Configuration
+# Optimized for speed, real-time analysis, and comprehensive visualization
+
+# System Configuration
+system:
+  name: "Advanced Cybersecurity Detection System"
+  version: "2.0.0"
+  description: "Real-time network traffic analysis with advanced ML algorithms"
+  max_workers: 8
+  timeout: 15
+  cache_ttl: 600
+
+# Data Collection Configuration
+data_collection:
+  # Real-time network monitoring
+  capture_interface: "auto" # Auto-detect or specify like "Wi-Fi" or "Ethernet"
+  capture_duration: 60 # seconds per capture session
+  packet_limit: 10000 # max packets per session
+  filter_expression: "tcp or udp or icmp" # BPF filter
+
+  # Feature extraction
+  flow_timeout: 120 # seconds
+  flow_analysis: true
+  packet_analysis: true
+
+  # Real-time processing
+  streaming: true
+  batch_size: 1000
+  processing_delay: 0.1 # seconds
+
+# Machine Learning Models
+models:
+  # Fast Classification Models
+  random_forest:
+    n_estimators: 100
+    max_depth: 15
+    min_samples_split: 5
+    min_samples_leaf: 2
+    random_state: 42
+    n_jobs: -1
+
+  xgboost:
+    n_estimators: 200
+    max_depth: 8
+    learning_rate: 0.1
+    subsample: 0.8
+    colsample_bytree: 0.8
+    random_state: 42
+    n_jobs: -1
+
+  lightgbm:
+    n_estimators: 150
+    max_depth: 10
+    learning_rate: 0.1
+    num_leaves: 31
+    random_state: 42
+    n_jobs: -1
+
+  # Anomaly Detection Models
+  isolation_forest:
+    n_estimators: 100
+    contamination: 0.1
+    random_state: 42
+    n_jobs: -1
+
+  local_outlier_factor:
+    n_neighbors: 20
+    contamination: 0.1
+    n_jobs: -1
+
+  # Deep Learning Models (if available)
+  neural_network:
+    hidden_layers: [128, 64, 32]
+    dropout_rate: 0.3
+    learning_rate: 0.001
+    batch_size: 32
+    epochs: 50
+
+# Feature Engineering
+features:
+  # Network Layer Features
+  ip_features: true
+  tcp_features: true
+  udp_features: true
+  icmp_features: true
+
+  # Statistical Features
+  statistical_features: true
+  time_based_features: true
+  frequency_features: true
+
+  # Behavioral Features
+  flow_behavior: true
+  packet_patterns: true
+  connection_patterns: true
+
+  # Advanced Features
+  entropy_features: true
+  correlation_features: true
+  wavelet_features: false # CPU intensive
+
+  # Feature Selection
+  feature_selection: "mutual_info"
+  max_features: 100
+  correlation_threshold: 0.95
+
+# Preprocessing
+preprocessing:
+  # Data Cleaning
+  remove_duplicates: true
+  handle_missing: "interpolate"
+  outlier_detection: true
+
+  # Scaling
+  scaling_method: "robust" # robust, standard, minmax
+  scaling_range: [-1, 1]
+
+  # Encoding
+  categorical_encoding: "target" # target, onehot, label
+  numerical_encoding: "none"
+
+  # Dimensionality Reduction
+  pca_enabled: true
+  pca_variance: 0.95
+  umap_enabled: false # CPU intensive
+  tsne_enabled: false # CPU intensive
+
+# Real-time Analysis
+real_time:
+  # Performance Optimization
+  parallel_processing: true
+  gpu_acceleration: false # if available
+  memory_optimization: true
+
+  # Streaming Analysis
+  window_size: 1000
+  sliding_window: true
+  update_frequency: 1.0 # seconds
+
+  # Alert System
+  alert_threshold: 0.8
+  alert_cooldown: 60 # seconds
+  alert_channels: ["web", "log", "email"]
+
+# Visualization
+visualization:
+  # Real-time Charts
+  real_time_charts: true
+  update_interval: 1.0 # seconds
+
+  # Chart Types
+  charts:
+    - network_traffic_flow
+    - attack_distribution
+    - model_performance
+    - system_metrics
+    - packet_analysis
+    - flow_analysis
+    - anomaly_scores
+    - feature_importance
+
+  # Chart Configuration
+  chart_config:
+    figure_size: [12, 8]
+    dpi: 100
+    theme: "dark_background"
+    animation: true
+
+  # Interactive Features
+  interactive: true
+  zoom: true
+  pan: true
+  hover_info: true
+
+# Database
+database:
+  # Storage
+  storage_type: "sqlite" # sqlite, postgresql, mongodb
+  storage_path: "data/cybersecurity.db"
+
+  # Caching
+  cache_enabled: true
+  cache_size: 1000
+  cache_ttl: 3600
+
+  # Backup
+  backup_enabled: true
+  backup_interval: 24 # hours
+  backup_retention: 7 # days
+
+# Security
+security:
+  # Access Control
+  authentication: true
+  authorization: true
+  api_keys: true
+
+  # Data Protection
+  encryption: true
+  anonymization: false
+  retention_policy: 30 # days
+
+  # Monitoring
+  audit_logging: true
+  intrusion_detection: true
+  rate_limiting: true
+
+# Performance Monitoring
+monitoring:
+  # System Metrics
+  cpu_monitoring: true
+  memory_monitoring: true
+  network_monitoring: true
+  disk_monitoring: true
+
+  # Application Metrics
+  response_time: true
+  throughput: true
+  error_rate: true
+  availability: true
+
+  # Alerting
+  alerting_enabled: true
+  alert_thresholds:
+    cpu_usage: 80
+    memory_usage: 85
+    response_time: 5.0
+    error_rate: 5.0
+
+# Logging
+logging:
+  level: "INFO"
+  format: "detailed"
+  output: ["file", "console"]
+  file_path: "logs/cybersecurity.log"
+  max_file_size: "10MB"
+  backup_count: 5
